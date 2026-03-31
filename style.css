@@ -1,0 +1,56 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+.center{
+    text-align: center;
+}
+.card{
+    width: 400px;
+   border-radius: 5;
+    border: 5px solid rgb(200, 192, 192);
+    position: relative;
+    overflow: hidden;
+    color:whitesmoke;
+    background-repeat: no-repeat;
+    border-color:lightcyan;
+   
+}
+p{
+    text-align: center;
+    padding: 20px;
+    color: chocolate;
+}
+h1{
+    margin-top: 50px;
+    margin-bottom: 100px;
+    color:whitesmoke;
+    z-index: 1;
+}
+.btn{
+    width: 100%;
+    background-color:black;
+    color:whitesmoke;
+    padding: 10 20px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    border-radius: 20px; 
+
+}
+.circle{
+    width: 400px;
+    height: 400px;
+    background-color:palevioletred;
+    border-radius: 50%;
+    position: absolute;
+    top: -210px;
+    left: 0px;
+    z-index: -1;
+ 
+    
+    
+
+
+}
+
